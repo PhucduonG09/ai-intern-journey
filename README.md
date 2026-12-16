@@ -27,9 +27,6 @@
 - [OK]    ~/projects             /home/phucduong/projects
 - [OK]    disk                   còn trống 26.4 GB tại /mnt/c
 - [OK]    RAM WSL                9.7 GB
-
-Tổng kết: 13 OK, 1 THIẾU
-Sửa các mục THIẾU rồi chạy lại.
 ## Nhật ký
 
 | Thời gian | Chủ đề | Sản phẩm | Ghi chú |
